@@ -1,29 +1,57 @@
 # Web Development Laboratory Practicals (RU100-01-00002-V2)
 
-**Student Name:** B. Harshini  
-**Roll Number:** RU-26-01130  
-**Email:** harshinibunga4106@gmail.com  
-**Location:** Bhilai, Chhattisgarh, India  
-**Course:** B.Tech Computer Science & Engineering (1st Year)  
-**University:** Rungta International Skills University, Bhilai  
+A complete submission repository for 1st-year B.Tech Computer Science & Engineering web development practicals, covering semantic HTML5, responsive CSS3 layouts, JavaScript DOM/event handling, JSON integration, and GitHub Pages deployment.
 
-## Education
-- **B.Tech (CSE)** - 1st Year, Rungta International Skills University, Bhilai (Pursuing)
-- **Class 12th** - Passed in 2026
-- **Class 10th** - Passed in 2024
+## Student Details
+- **Name:** B. Harshini
+- **Roll Number:** RU-26-01130
+- **Course:** B.Tech in Computer Science & Engineering (1st Year)
+- **University:** Rungta International Skills University, Bhilai
+- **Location:** Bhilai, Chhattisgarh, India
+- **Email:** harshinibunga4106@gmail.com
+- **GitHub:** https://github.com/B-Harshini09
 
-## Skills
-HTML5 | CSS3 | JavaScript | Python | Git & GitHub
+## Academic Qualifications
+| Qualification | Institution / Board | Year | Status |
+| :--- | :--- | :--- | :--- |
+| **B.Tech (CSE)** | Rungta International Skills University, Bhilai | 2026 – Present | 1st Year (Pursuing) |
+| **Class 12th (Senior Secondary)** | Higher Secondary Education | 2026 | Completed |
+| **Class 10th (Secondary)** | Secondary Education | 2024 | Completed |
 
-## Unit-Wise Practicals
-| Unit | Practical Title | Key Technologies |
-|------|-----------------|------------------|
-| Unit-1 | Basic Personal Profile Webpage | HTML Fundamentals |
-| Unit-2 | Online Event Registration Page | HTML5 Forms & CSS3 |
-| Unit-3 | Responsive Student Information Card | CSS Box Model, Flexbox & Media Queries |
-| Unit-4 | Interactive Simple Calculator | JavaScript Functions, DOM & Event Listeners |
-| Unit-5 | Personal Portfolio Website | HTML5, CSS3, JS, JSON & GitHub Pages |
+## Technical Skills
+- **Frontend:** HTML5 (semantic tags, forms, lists, links, tables)
+- **Styling:** CSS3 (Box Model, Flexbox, CSS Grid, hover transitions, media queries)
+- **Scripting:** JavaScript (`addEventListener`, `parseFloat`, conditionals, `fetch`, JSON)
+- **Tools & Languages:** Python, Git, GitHub, GitHub Pages, VS Code Live Server
 
-## How to Run
-- Open `index.html` of **Unit-1** to **Unit-4** directly in any web browser.
-- For **Unit-5**, open `index.html` using **VS Code Live Server** or deploy via **GitHub Pages** so that `student.json` loads properly.
+## Repository Structure
+```text
+RU-26-01130/
+├── README.md
+├── Unit-1/
+│   ├── index.html
+│   └── Unit-1_Output_Screenshot.png
+├── Unit-2/
+│   ├── index.html
+│   ├── style.css
+│   └── Unit-2_Output_Screenshot.png
+├── Unit-3/
+│   ├── index.html
+│   ├── style.css
+│   ├── script.js
+│   ├── student.jpg
+│   └── Unit-3_Output_Screenshot.png
+├── Unit-4/
+│   ├── index.html
+│   ├── style.css
+│   ├── script.js
+│   └── Unit-4_Output_Screenshot.png
+└── Unit-5/
+    ├── index.html
+    ├── script.js
+    ├── student.json
+    ├── css/
+    │   └── style.css
+    ├── images/
+    │   └── student.jpg
+    └── Unit-5_Output_Screenshot.png

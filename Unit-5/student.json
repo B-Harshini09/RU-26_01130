@@ -1,0 +1,14 @@
+{
+    "name": "B. Harshini",
+    "roll": "RU-26-01130",
+    "course": "B.Tech CSE (1st Year)",
+    "university": "Rungta International Skills University, Bhilai",
+    "email": "harshinibunga4106@gmail.com",
+    "location": "Bhilai, Chhattisgarh, India",
+    "education": [
+        { "year": "2026 - Present", "title": "B.Tech in Computer Science & Engineering", "detail": "Rungta International Skills University, Bhilai (1st Year)" },
+        { "year": "2026", "title": "Class 12th (Senior Secondary)", "detail": "Completed in 2026" },
+        { "year": "2024", "title": "Class 10th (Secondary)", "detail": "Completed in 2024" }
+    ],
+    "skills": ["HTML", "CSS", "JavaScript", "Python"]
+}
